@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght@8..144,100..1000&display=swap');
+
+:root{
+    --defaultbg:transparent;
+}
+
+*{
+    overflow:hidden;
+    box-sizing: border-box;
+}
+
+body{
+    background: var(--defaultbg);
+}
+
+ @keyframes trait {
+     0% {
+         margin-left: 100%;
+         width: 200%;
+         color:aqua;
+     }
+
+     50%{
+        color:blueviolet
+     }
+
+     100% {
+         margin-left: 0%;
+         width: 100%;
+         color:blue;
+     }
+ }
+
+ .trait{
+    animation:trait 10s linear infinite;
+ }
